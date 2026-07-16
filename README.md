@@ -74,7 +74,7 @@ border-zinc-200 dark:border-zinc-800
 | `src/pages/`            | `app/` directory (App Router)          |
 | `vite.config.js`        | `next.config.js`                       |
 
------
+---
 
 ## 🐛 Bugs Fixed
 1. **Debug text removed** — `Details.jsx` had `Scroll Progress: X%` visible on page
